@@ -7,6 +7,7 @@ import type { SkillItem } from "@/types/skillsConfig";
 export const skillsData: SkillItem[] = [
 	{
 		name: "JavaScript",
+		enable: false,
 		description:
 			"ES2020+ syntax, async plumbing, and event-driven browser code.",
 		icon: "simple-icons:javascript",
@@ -15,6 +16,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "TypeScript",
+		enable: false,
 		description: "Typed application code and maintainable contracts.",
 		icon: "simple-icons:typescript",
 		category: "frontend",
@@ -22,6 +24,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Astro",
+		enable: false,
 		description: "Content-focused sites with fast server-rendered output.",
 		icon: "simple-icons:astro",
 		category: "frontend",
@@ -29,6 +32,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Svelte",
+		enable: false,
 		description: "Focused interactive islands and component systems.",
 		icon: "simple-icons:svelte",
 		category: "frontend",
@@ -36,6 +40,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "React",
+		enable: false,
 		description: "Composable component trees with hooks and client state.",
 		icon: "simple-icons:react",
 		category: "frontend",
@@ -43,6 +48,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Vue",
+		enable: false,
 		description: "Progressive component authoring for rapid single-page apps.",
 		icon: "simple-icons:vuedotjs",
 		category: "frontend",
@@ -50,6 +56,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Tailwind CSS",
+		enable :false,
 		description: "Utility-first styling for rapidly composed interfaces.",
 		icon: "simple-icons:tailwindcss",
 		category: "frontend",
@@ -57,6 +64,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Sass",
+		enable: false,
 		description: "Nesting, variables, and mixins for maintainable stylesheets.",
 		icon: "simple-icons:sass",
 		category: "frontend",
@@ -64,6 +72,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Node.js",
+		enable: false,
 		description: "Build tooling, services, and content pipelines.",
 		icon: "simple-icons:nodedotjs",
 		category: "backend",
@@ -74,17 +83,19 @@ export const skillsData: SkillItem[] = [
 		description: "Scripting, data wrangling, and service automation.",
 		icon: "simple-icons:python",
 		category: "backend",
-		level: "intermediate",
+		level: "beginner",
 	},
 	{
 		name: "Java",
+		enable: true,
 		description: "Typed OO code for larger service and tooling layers.",
 		icon: "simple-icons:openjdk",
 		category: "backend",
-		level: "intermediate",
+		level: "beginner",
 	},
 	{
 		name: "Go",
+		enable: false,
 		description: "Concurrent services and small high-performance tools.",
 		icon: "simple-icons:go",
 		category: "backend",
@@ -92,6 +103,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Rust",
+		enable: false,
 		description: "Memory-safe systems code and performance-critical paths.",
 		icon: "simple-icons:rust",
 		category: "backend",
@@ -99,6 +111,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "C++",
+		enable: true,
 		description: "Native modules and performance-sensitive components.",
 		icon: "simple-icons:cplusplus",
 		category: "backend",
@@ -106,13 +119,15 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "C",
+		enable: true,
 		description: "Low-level systems work close to the runtime.",
 		icon: "simple-icons:c",
 		category: "backend",
-		level: "beginner",
+		level: "intermediate",
 	},
 	{
 		name: "Kotlin",
+		enable: false,
 		description: "Concise JVM/Android code with modern null safety.",
 		icon: "simple-icons:kotlin",
 		category: "backend",
@@ -120,6 +135,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Swift",
+		enable: false,
 		description: "Native Apple-platform code and small CLIs.",
 		icon: "simple-icons:swift",
 		category: "backend",
@@ -127,6 +143,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Ruby",
+		enable: false,
 		description: "Readable scripting and quick automation.",
 		icon: "simple-icons:ruby",
 		category: "backend",
@@ -134,6 +151,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "PHP",
+		enable: false,
 		description: "Server-rendered web code and content platforms.",
 		icon: "simple-icons:php",
 		category: "backend",
@@ -141,6 +159,7 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "PostgreSQL",
+		enable: false,
 		description: "Relational data modeling and application queries.",
 		icon: "simple-icons:postgresql",
 		category: "backend",
@@ -148,11 +167,28 @@ export const skillsData: SkillItem[] = [
 	},
 	{
 		name: "Playwright",
+		enable: false,
 		description: "User-facing regression and accessibility testing.",
 		icon: "simple-icons:playwright",
 		category: "tooling",
 		level: "advanced",
 	},
+	{
+		name: "Photoshop",
+		enable :true,
+		description: "image editing and design software.",
+		icon: "icon-park-solid:adobe-photoshop",
+		category: "tooling",
+		level: "intermediate",
+	},
+	{
+		name: "MySQL",
+		enable :true,
+		description: "storing, querying, and managing data.",
+		icon: "iconaut:mysql-duo",
+		category: "backend",
+		level: "intermediate",
+	}
 ];
 
 /** 获取所有技能数据列表 */

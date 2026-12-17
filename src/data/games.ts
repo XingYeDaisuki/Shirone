@@ -14,24 +14,6 @@ import type { GameItem } from "@/types/gamesConfig";
 
 export const gamesData: GameItem[] = [
 	{
-		id: "nte-neverness-to-everness",
-		name: "NTE: Neverness to Everness",
-		developer: "Hotta Studio",
-		category: "open-world",
-		status: "playing",
-		cover: "assets/games/yihuan-hero.jpg",
-		icon: "material-symbols:explore-outline-rounded",
-		rating: 4.5,
-		hours: 86,
-		platform: "PC",
-		year: "2026",
-		tags: ["Open World", "Urban", "Supernatural"],
-		description:
-			"A supernatural urban open-world RPG. As an anomaly-user who senses the “waves” of people and anomalies, you join E.T.D Squad Six and investigate the city's paranormal events.",
-		link: "https://yh.wanmei.com/main.html",
-		featured: true,
-	},
-	{
 		id: "minecraft",
 		name: "Minecraft",
 		developer: "Mojang Studios",
@@ -45,7 +27,24 @@ export const gamesData: GameItem[] = [
 		year: "2011",
 		tags: ["Sandbox", "Survival", "Building"],
 		description:
-			"A blocky sandbox where you mine, craft and build across procedurally generated worlds. Survive the night, or just keep building — alone or with friends.",
+			"建造火柴盒，生电。独自探索，或与朋友同行",
 		link: "https://www.minecraft.net/",
 	},
+	{
+		id: "bluearchive",
+		name: "Blue Archive",
+		developer: "Nexon&Yostar",
+		category: "RPG",
+		status: "playing",
+		cover: "assets/games/bluearchive.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 5,
+		hours: 420,
+		platform: "PC&Mobile",
+		year: "2021",
+		tags: ["青春", "剧情", "角色养成"],
+		description:
+			"在基沃托斯当老师的日常。喜欢这里轻快的音乐、学生们的故事，以及那些从嬉笑日常走向认真与感动的瞬间。",
+		link: "https://bluearchive.nexon.com/",
+	}
 ];

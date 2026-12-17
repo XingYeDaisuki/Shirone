@@ -78,6 +78,8 @@
     "@iconify-json/fa6-brands": "^1.2.6",
     "@iconify-json/fa6-regular": "^1.2.4",
     "@iconify-json/fa6-solid": "^1.2.4",
+    "@iconify-json/icon-park-solid": "^1.2.4",
+    "@iconify-json/iconaut": "^1.2.6",
     "@iconify-json/material-symbols": "^1.2.92",
     "@iconify/svelte": "^5.2.2",
     "@material/material-color-utilities": "^0.4.0",

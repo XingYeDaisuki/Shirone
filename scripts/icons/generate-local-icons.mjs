@@ -26,6 +26,8 @@ const iconPrefixes = new Set([
 	"fa6-solid",
 	"material-symbols",
 	"simple-icons",
+	"icon-park-solid",
+	"iconaut",
 ]);
 
 function collectSourceFiles(directory) {
