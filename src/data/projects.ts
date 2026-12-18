@@ -9,7 +9,7 @@ export const projectsData: ProjectItem[] = [
 		key: "shirone",
 		title: "Shirone Fork",
 		summary:
-			"An Astro blog theme shaped around an M3E component system, expressive content, and resilient client navigation.",
+			"基于 Shirone 博客主题的个人定制",
 		category: "theme",
 		phase: "building",
 		technologies: ["Astro", "Svelte", "TypeScript", "Tailwind CSS"],

@@ -188,6 +188,14 @@ export const skillsData: SkillItem[] = [
 		icon: "iconaut:mysql-duo",
 		category: "backend",
 		level: "intermediate",
+	},
+	{
+		name: "Linux",
+		enable :true,
+		description: "目前就会点Shell?",
+		icon: "iconaut:linux",
+		category: "tooling",
+		level: "intermediate",
 	}
 ];
 
